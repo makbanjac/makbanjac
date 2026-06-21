@@ -1,9 +1,3 @@
-<!--
-  GitHub PROFILE README for github.com/makbanjac
-  This file is pushed to a repo named "makbanjac" — GitHub renders it on the profile.
-  Everything here is true and maps to real repos. Widgets are live (render as images).
--->
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=30&pause=1200&color=8B7CFF&center=true&vCenter=true&width=640&lines=Entrepreneur+%26+builder;Turning+ideas+into+things;Founder+since+seventeen;Building+the+physical+layer" alt="Mak Banjac" />
